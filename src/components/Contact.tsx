@@ -11,14 +11,14 @@ export default function Contact() {
     {
       icon: Mail,
       label: 'Email',
-      value: 'max@maxma.dev',
-      href: 'mailto:max@maxma.dev',
+      value: 'max.jian.ma@gmail.com',
+      href: 'mailto:max.jian.ma@gmail.com',
     },
     {
       icon: Linkedin,
       label: 'LinkedIn',
-      value: '/in/maxma',
-      href: 'https://linkedin.com',
+      value: '/in/maxma-jian',
+      href: 'https://www.linkedin.com/in/ma-jian-8bb978348linkedin.com',
     },
   ];
 
